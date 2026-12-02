@@ -265,13 +265,13 @@ sql-ecommerce-business-analysis
 
 # Author
 
-**Sagar Bairwa**
+**Khushal Kumar**
 
-📧 Email: sagar.bairwa.tech@gmail.com
+📧 Email: khushalkumarsk@gmail.com
 
-💼 LinkedIn: https://linkedin.com/in/sagarbairwa
+💼 LinkedIn: https://linkedin.com/in/khush4lkum4r
 
-💻 GitHub: https://github.com/sagar-bairwa
+💻 GitHub: https://github.com/Khushal-Kumar
 
 ---
 
