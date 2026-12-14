@@ -267,8 +267,6 @@ sql-ecommerce-business-analysis
 
 **Khushal Kumar**
 
-📧 Email: khushalkumarsk@gmail.com
-
 💼 LinkedIn: https://linkedin.com/in/khush4lkum4r
 
 💻 GitHub: https://github.com/Khushal-Kumar
